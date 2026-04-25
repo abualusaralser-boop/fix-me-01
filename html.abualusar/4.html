@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f3f4f6; color: #111; }
+    header { background: #17072b; color: #fff; padding: 24px; }
+    nav ul { display: flex; gap: 16px; list-style: none; margin: 0; padding: 0; }
+    nav a { color: #fff; text-decoration: none; }
+    main { max-width: 1024px; margin: 24px auto; padding: 0 16px; }
+    section { background: #fff; border-radius: 16px; padding: 24px; margin-bottom: 24px; box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+    .hero { display: grid; gap: 18px; }
+    .grid-two { display: grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap: 18px; }
+    .card { background: #eef2ff; border-radius: 14px; padding: 18px; }
+    footer { background: #8c15e9; color: #fff; padding: 24px; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Test Page</h1>
+      <p>Exercise 4: A page using correct HTML structure.</p>
+    </div>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#welcome">Welcome</a></li>
+        <li><a href="#lineup">Line Up</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="welcome" class="hero">
+      <article>
+        <h2>Welcome to Digi Fest</h2>
+        <p>This sample page shows a well-structured webpage using semantic HTML elements like header, nav, main, section, article, and footer.</p>
+      </article>
+      <aside class="card">
+        <h3>About the event</h3>
+        <p>A celebration of web technology and innovation in the city, featuring educational sessions and live demonstrations.</p>
+      </aside>
+    </section>
+
+    <section id="lineup">
+      <h2>Line Up</h2>
+      <div class="grid-two">
+        <article class="card">
+          <h3>Workshop Session</h3>
+          <p>An educational presentation on design and development.</p>
+        </article>
+        <article class="card">
+          <h3>Project Showcase</h3>
+          <p>A showcase of collaborative creative projects from developers and artists.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact Us</h2>
+      <p>If you want to learn more about the program, you can email us or follow us on social media.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Digi Fest. All rights reserved.</p>
+  </footer>
+</body>
+</html>

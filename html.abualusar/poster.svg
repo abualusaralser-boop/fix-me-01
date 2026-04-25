@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title description">
+  <title id="title">Video poster</title>
+  <description id="description">Poster image for the embedded video</description>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5a7cff" />
+      <stop offset="100%" stop-color="#221d5d" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)" />
+  <circle cx="640" cy="340" r="125" fill="rgba(255,255,255,0.14)" />
+  <polygon points="600,295 600,385 690,340" fill="#fff" />
+  <text x="640" y="590" font-family="Inter, sans-serif" font-size="48" text-anchor="middle" fill="#eef2ff">Local Video</text>
+</svg>
